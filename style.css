@@ -1,0 +1,123 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #141519;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: sans-serif;
+}
+.box-2 {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 370px;
+  height: 400px;
+  background-color: #1f2630;
+  border-radius: 20px;
+  .icon img {
+    width: 130px;
+  }
+  .info p {
+    width: 160px;
+    font-size: 13px;
+    text-align: center;
+    padding: 5px;
+    border-radius: 30px;
+    color: #fc7613;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+  }
+  .thank p {
+    font-size: 25px;
+    color: white;
+  }
+  .desc p {
+    color: #a5aab1;
+    font-size: 15px;
+    line-height: 24px;
+    text-align: center;
+    width: 350px;
+  }
+  
+}
+.box {
+  width: 370px;
+  height: 400px;
+  background-color: #1f2630;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+  .star {
+    p.star {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+    }
+  }
+  button {
+    width: 320px;
+    height: 40px;
+    border-radius: 20px;
+    border: none;
+    color: #141519;
+    background-color: #fc7613;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  button:active,
+  button:hover {
+    background-color: white;
+  }
+  p.title {
+    font-size: 25px;
+    color: white;
+  }
+  p.desc {
+    color: #a5aab1;
+    font-size: 13px;
+    line-height: 20px;
+  }
+  .circles {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    justify-content: center;
+    p {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      flex-shrink: 0;
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      transition: 0.2s;
+    }
+    p:hover {
+      background-color: white;
+      color: #141519;
+    }
+
+    p.active {
+      background-color: #fc7613;
+    }
+  }
+}
